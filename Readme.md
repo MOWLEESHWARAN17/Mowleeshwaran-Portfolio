@@ -17,7 +17,7 @@ A modern, responsive personal portfolio website showcasing my skills and experie
 
 ## 🚀 Live Demo
 
-Visit the live website: [https://coruscating-dragon-69416f.netlify.app](https://coruscating-dragon-69416f.netlify.app)
+Visit the live website: [https://mowleeshwaranvr.netlify.app/](https://mowleeshwaranvr.netlify.app/)
 
 ## 📋 Sections
 
